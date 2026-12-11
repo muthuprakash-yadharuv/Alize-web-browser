@@ -1,88 +1,40 @@
-# Alize Web Browser
+﻿# ALIZE Secure Browser
 
-## Overview
+A cross-platform secure web browser built with Flutter. Team project led by Muthu Prakash A, November 2025 to May 2026.
 
-Alize Web Browser is a secure Android browser developed as my Final Year B.E. Computer Science Project.
+## Demo
 
-The objective of this project is to improve safe web browsing using multiple security features including phishing detection, malware download scanning and encrypted password storage.
+[![ALIZE Secure Browser demo](https://img.youtube.com/vi/kxjmBN15EsI/hqdefault.jpg)](https://www.youtube.com/watch?v=kxjmBN15EsI)
 
----
+*Click the image to watch the demo (about 4 minutes).*
 
 ## Features
 
-- Secure Android Browser
-- URL Threat Detection
-- HTTPS Enforcement
-- Malware Download Scanning
-- AES-256 Password Vault
-- Privacy Protection
-- Simple User Interface
+- Real-time URL threat detection to block malicious sites
+- Malware-download scanning to block malicious files
+- AES-256 encrypted password vault
+- HTTPS-only browsing
 
----
+## My role
 
-## Technologies
+Team lead. I led the team from design to delivery across Android and Windows.
+*[Add 2-3 specifics in your own words: what you designed, reviewed or built yourself.]*
 
-- Flutter
-- Java
-- Android SDK
-- Firebase
-- AES-256 Encryption
+## Download
 
----
+The Android build is on the [Releases page](../../releases). The SHA-256 checksum is in the release notes, so you can verify your download.
 
-## Repository Contents
+Installing needs "install from unknown sources" enabled for your browser or file manager, because this build is not distributed through Google Play. Only install it if you trust the source.
 
-```
-docs/
-    Final Year Project Report
+## Tech stack
 
-apk/
-    Android APK
+Flutter (Dart), Android.
 
-demo/
-    Project Demonstration Video
+## Project status
 
-screenshots/
-    Application Screenshots
-```
+This repository contains the release build and the demo video. The full source code is not currently published here.
 
----
+This is an academic project and has not had an independent security audit. Do not rely on it to protect sensitive data.
 
-## Project Demonstration
+© 2026 ALIZE project team. All rights reserved.
 
-Watch the demo video inside the **demo** folder.
-
----
-
-## Documentation
-
-The complete project report is available in the **docs** folder.
-
----
-
-## Important Note
-
-The original source code for this project was lost due to an unexpected failure of my Linux development machine.
-
-Despite multiple recovery attempts, the source code could not be restored.
-
-To preserve the work completed during my final year, this repository contains:
-
-- Application APK
-- Final Year Project Report
-- Demonstration Video
-- Application Screenshots
-
-This repository is intended to document the completed project.
-
----
-
-## Author
-
-**Muthu Prakash**
-
-LinkedIn:
-https://linkedin.com/in/muthuprakash-yadharuv
-
-GitHub:
-https://github.com/muthuprakash-yadharuv
