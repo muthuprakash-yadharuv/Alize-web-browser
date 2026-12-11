@@ -18,7 +18,6 @@ A cross-platform secure web browser built with Flutter. Team project led by Muth
 ## My role
 
 Team lead. I led the team from design to delivery across Android and Windows.
-*[Add 2-3 specifics in your own words: what you designed, reviewed or built yourself.]*
 
 ## Download
 
